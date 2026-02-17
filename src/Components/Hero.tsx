@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { ThumbsUp, PenLine } from "lucide-react";
 
 
@@ -6,14 +5,13 @@ interface heroProp {
     subtitle: string;
     changeSubtitle: () => void; 
     bgColor: string;
+    updateCounter: () => void;
+    counter: number; 
+    setCounter: (value: number) => void;
 }
-export default function Hero({ subtitle, changeSubtitle , bgColor}: heroProp) {
-    const [counter, setCounter] = useState<number>(0)
+export default function Hero({ subtitle, changeSubtitle , bgColor, updateCounter, counter, setCounter}: heroProp) {
 
-    const updateCounter = () => {
-        return counter + 1
-    }
-
+ 
     return (
         <>
             <section className= {`${bgColor} text-white p-4 mt-8`}>
@@ -21,7 +19,7 @@ export default function Hero({ subtitle, changeSubtitle , bgColor}: heroProp) {
                 <p className="text-red-600">Upload pdf</p>
                 <button onClick={changeSubtitle}><PenLine color="blue"/></button>
                 <p>{subtitle}</p>
-                <button className="text-red-600" onClick={() => setCounter(updateCounter)}>  <ThumbsUp color="blue" /></button>
+                <button className="text-red-600" onClick={updateCounter}>  <ThumbsUp color="blue" /></button>
                 <p>{counter}</p>
             </section>
         </>

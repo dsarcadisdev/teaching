@@ -6,13 +6,18 @@ import { useState } from 'react'
 
 function App() {
   const [ subtitle, setSubtitle] = useState<string>("Change text")
+    const [counter, setCounter] = useState<number>(0)
+
+   const updateCounter = () => {
+       setCounter(prev => prev + 1)
+    }
 
 
 
   return (
     <>
-      <Header />
-      <Hero bgColor = "bg-blue-600" changeSubtitle = {()=> setSubtitle("nuovo testo")} subtitle = {subtitle} />
+      <Header counter={counter}/>
+      <Hero bgColor = "bg-blue-600" changeSubtitle = {()=> setSubtitle("nuovo testo")} subtitle = {subtitle} updateCounter = {updateCounter} counter={counter} setCounter={setCounter}/>
       <Footer bgColor = "bg-gray-600" />
     </>
   )
