@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1",
+    "title": "React Fundamentals Guide",
+    "projectName": "React Mastery",
+    "level": 1,
+    "file": {
+      "type": "pdf",
+      "fileName": "react-fundamentals.pdf"
+    },
+    "author": "Mario Rossi"
+  },
+  {
+    "id": "2",
+    "title": "Advanced TypeScript Patterns",
+    "projectName": "TS Pro",
+    "level": 3,
+    "file": {
+      "type": "pdf",
+      "fileName": "advanced-typescript.pdf"
+    },
+    "author": "Luca Bianchi"
+  },
+  {
+    "id": "3",
+    "title": "CosmosDB Integration Guide",
+    "projectName": "Cloud Integration",
+    "level": 2,
+    "file": {
+      "type": "pdf",
+      "fileName": "cosmosdb-guide.pdf"
+    },
+    "author": "Anna Verdi"
+  }
+]

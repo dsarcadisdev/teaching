@@ -3,6 +3,7 @@ import Header from './Components/Header'
 import Footer from './Components/Footer'
 import Hero from './Components/Hero'
 import { useState } from 'react'
+import DataVisualisationInComponent from './Components/DataVisualisationInComponent'
 
 function App() {
   const [ subtitle, setSubtitle] = useState<string>("Change text")
@@ -17,6 +18,7 @@ function App() {
   return (
     <>
       <Header counter={counter}/>
+      <DataVisualisationInComponent />
       <Hero bgColor = "bg-blue-600" changeSubtitle = {()=> setSubtitle("nuovo testo")} subtitle = {subtitle} updateCounter = {updateCounter} counter={counter} setCounter={setCounter}/>
       <Footer bgColor = "bg-gray-600" />
     </>
